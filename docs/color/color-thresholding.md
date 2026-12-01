@@ -16,11 +16,19 @@
 
 Це особливо корисно під час налаштування діапазонів HSV, оскільки можна спостерігати, як зміна кожного параметра впливає на результат розпізнавання.
 
-[//]: # (IMAGE: Video Feed — скриншот вибору режиму Threshold у випадаючому списку під відеопотоком)
 
-![Вибір режиму Threshold](https://player.vimeo.com/video/872693008)
 
-https://player.vimeo.com/video/872693008
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%;">
+  <iframe 
+    src="https://player.vimeo.com/video/872693008" 
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
+    allow="autoplay; fullscreen; picture-in-picture" 
+    allowfullscreen>
+  </iframe>
+</div>
+
+
+
 
 ## Інструменти колірної фільтрації (Thresholding Wands)
 
