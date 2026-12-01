@@ -85,6 +85,15 @@ ID задаються списком чисел через кому, напри�
 
 Якщо роботу потрібна лише одна конкретна мітка, вкажи її ID.
 
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%;">
+  <iframe 
+    src="https://player.vimeo.com/video/872728604?autoplay=1&loop=1&muted=1&background=1" 
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
+    allow="autoplay; fullscreen; picture-in-picture" 
+    allowfullscreen>
+  </iframe>
+</div>
+
 ### Cropping
 
 Дозволяє обрізати частину зображення, яку Limelight не повинен обробляти.
@@ -93,9 +102,27 @@ ID задаються списком чисел через кому, напри�
 
 Для динамічної зміни області обрізання під час роботи можна використовувати ключ `crop` у NetworkTables.
 
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%;">
+  <iframe 
+    src="https://player.vimeo.com/video/872728905?autoplay=1&loop=1&muted=1&background=1" 
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
+    allow="autoplay; fullscreen; picture-in-picture" 
+    allowfullscreen>
+  </iframe>
+</div>
+
 ### Multi-Target Sorting and Grouping
 
 Дозволяє групувати та сортувати кілька знайдених міток за заданими параметрами.
 
 Це корисно, коли камера одночасно бачить декілька AprilTags. Наприклад, за допомогою фільтра `Area` можна відкидати занадто малі мітки, які знаходяться далеко від камери.
+
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%;">
+  <iframe 
+    src="https://player.vimeo.com/video/872752999?autoplay=1&loop=1&muted=1&background=1" 
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
+    allow="autoplay; fullscreen; picture-in-picture" 
+    allowfullscreen>
+  </iframe>
+</div>
 
