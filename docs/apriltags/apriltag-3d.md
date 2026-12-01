@@ -21,6 +21,16 @@ Limelight OS підтримує три рівні 3D-відстеження Apri
 
 Це дає змогу використовувати звичайний алгоритм наведення, не змінюючи основну логіку програми.
 
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%;">
+  <iframe 
+    src="https://player.vimeo.com/video/872728776?autoplay=1&loop=1&muted=1&background=1" 
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
+    allow="autoplay; fullscreen; picture-in-picture" 
+    allowfullscreen>
+  </iframe>
+</div>
+
+
 **Приклад використання у FTC:** робот бачить AprilTag на ігровій конструкції, але механізм має навестися не на саму мітку, а на отвір або іншу точку поруч із нею. Задавши зміщення цієї точки, можна використовувати `tx` і `ty` для точного наведення.
 
 ## Повне 3D-відстеження (Full 3D Tracking)
@@ -37,7 +47,14 @@ Limelight може визначати положення та орієнтаці
 
 Щоб правильно інтерпретувати ці значення, потрібно розуміти системи координат Limelight та перетворення між ними.
 
-Детальніше про це читай у розділі [Системи 3D-координат](apriltag-coordinate-systems.md).
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%;">
+  <iframe 
+    src="https://player.vimeo.com/video/872728641?autoplay=1&loop=1&muted=1&background=1" 
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
+    allow="autoplay; fullscreen; picture-in-picture" 
+    allowfullscreen>
+  </iframe>
+</div>
 
 ### Налаштування положення Limelight на роботі
 
@@ -65,7 +82,5 @@ Limelight може визначати положення та орієнтаці
 Після налаштування Limelight може передавати оцінку положення робота в системі координат поля через `botpose`.
 
 Ці дані можна використовувати в автономних програмах FTC для навігації, корекції траєкторії та визначення поточного положення робота.
-
-Детальніше про цей процес читай у розділі [Локалізація робота за допомогою MegaTag](apriltag-robot-localization.md).
 
 **Важливо:** для локалізації необхідно використовувати карту поля, яка відповідає поточному сезону FTC, та правильно налаштувати положення камери. Без цих параметрів Limelight не зможе коректно визначати положення робота відносно поля.
