@@ -307,7 +307,7 @@ a_y = atan2(y,1)
 
 [//]: # (IMAGE 10: Pixels to Angle Calculation — схема обчислення горизонтального та вертикального кутів)
 
-![Розрахунок кутів наведення](images/retro-theory/angle-calculation.png)
+![Розрахунок кутів наведення]([images/retro-theory/angle-calculation.png](https://docs.limelightvision.io/assets/images/Pixels2Angles_AngleCalc-4c16a75ea1ffc11db8c9e1e909fc55ff.jpg))
 
 ### Використання кутів у FTC
 
