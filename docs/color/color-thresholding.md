@@ -8,16 +8,6 @@
 
 Для налаштування колірної фільтрації Limelight використовує колірну модель HSV (Hue, Saturation, Value), яка дає змогу задавати діапазони відтінку, насиченості та яскравості.
 
-## Відеопотік (Video Feed)
-
-Цей параметр визначає, яке саме зображення передаватиметься через MJPEG-сервер для відображення у відеопотоці Limelight.
-
-Під час налаштування HSV-фільтрації рекомендується вибрати зображення **Threshold**. Воно показує результат колірної фільтрації та дає змогу відразу побачити, які пікселі проходять задані порогові значення.
-
-Це особливо корисно під час налаштування діапазонів HSV, оскільки можна спостерігати, як зміна кожного параметра впливає на результат розпізнавання.
-
-
-
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%;">
   <iframe 
     src="https://player.vimeo.com/video/872693008?autoplay=1&loop=1&muted=1&background=1" 
@@ -27,7 +17,13 @@
   </iframe>
 </div>
 
+## Відеопотік (Video Feed)
 
+Цей параметр визначає, яке саме зображення передаватиметься через MJPEG-сервер для відображення у відеопотоці Limelight.
+
+Під час налаштування HSV-фільтрації рекомендується вибрати зображення **Threshold**. Воно показує результат колірної фільтрації та дає змогу відразу побачити, які пікселі проходять задані порогові значення.
+
+Це особливо корисно під час налаштування діапазонів HSV, оскільки можна спостерігати, як зміна кожного параметра впливає на результат розпізнавання.
 
 
 ## Інструменти колірної фільтрації (Thresholding Wands)
@@ -54,9 +50,14 @@
 
 Використовується для усунення сторонніх кольорів, які помилково розпізнаються як частина цілі.
 
-[//]: # (IMAGE: Thresholding Wands — скриншот трьох інструментів Eyedropper, Add та Subtract)
-
-![Інструменти Thresholding Wands](images/color-thresholding/thresholding-wands.png)
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%;">
+  <iframe 
+    src="[https://player.vimeo.com/video/872692974?autoplay=1&loop=1&muted=1&background=1" 
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
+    allow="autoplay; fullscreen; picture-in-picture" 
+    allowfullscreen>
+  </iframe>
+</div>
 
 ## Відтінок (Hue)
 
