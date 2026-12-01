@@ -52,7 +52,7 @@
 
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%;">
   <iframe 
-    src="[https://player.vimeo.com/video/872692974?autoplay=1&loop=1&muted=1&background=1" 
+    src="https://player.vimeo.com/video/872692974?autoplay=1&loop=1&muted=1&background=1" 
     style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
     allow="autoplay; fullscreen; picture-in-picture" 
     allowfullscreen>
@@ -71,11 +71,7 @@ Hue визначає основний колір пікселя без урах�
 
 Це один із найважливіших параметрів, який потрібно налаштовувати під час колірної фільтрації.
 
-**Рекомендація:** намагайтеся зробити діапазон Hue якомога вужчим, зберігаючи при цьому всі необхідні пікселі цілі. Це допоможе уникнути помилкового розпізнавання сторонніх об'єктів під час переходу від лабораторних умов до справжнього ігрового поля FRC.
-
-[//]: # (IMAGE: Hue — скриншот повзунка Hue та приклади різних значень відтінку)
-
-![Налаштування Hue](images/color-thresholding/hue.png)
+**Рекомендація:** намагайтеся зробити діапазон Hue якомога вужчим, зберігаючи при цьому всі необхідні пікселі цілі. Це допоможе уникнути помилкового розпізнавання сторонніх об'єктів під час переходу від лабораторних умов до справжнього ігрового поля FTC.
 
 ## Насиченість (Saturation)
 
@@ -88,10 +84,6 @@ Saturation визначає ступінь насиченості кольору
 
 Налаштування цього параметра допомагає відокремити насичені кольори цілі від бляклих або майже білих ділянок зображення.
 
-[//]: # (IMAGE: Saturation — скриншот повзунка та приклади низької і високої насиченості)
-
-![Налаштування Saturation](images/color-thresholding/saturation.png)
-
 ## Яскравість (Value)
 
 Value визначає темність або яскравість кольору, тобто кількість чорного в ньому.
@@ -103,13 +95,18 @@ Value визначає темність або яскравість кольор
 
 Якщо залишити мінімальне значення на нулі, темні ділянки зображення також можуть потрапляти до результатів колірної фільтрації, створюючи зайві контури та перешкоди для розпізнавання цілі.
 
-[//]: # (IMAGE: Value — скриншот повзунка та приклади різних рівнів яскравості)
-
-![Налаштування Value](images/color-thresholding/value.png)
-
 ## Ерозія та дилатація (Erosion and Dilation)
 
 Erosion та Dilation — це операції морфологічної обробки зображення, які використовуються для коригування результатів HSV-фільтрації.
+
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%;">
+  <iframe 
+    src="https://player.vimeo.com/video/872692990?autoplay=1&loop=1&muted=1&background=1" 
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
+    allow="autoplay; fullscreen; picture-in-picture" 
+    allowfullscreen>
+  </iframe>
+</div>
 
 ### Ерозія (Erosion)
 
@@ -125,10 +122,6 @@ Dilation незначно збільшує області пікселів, як
 
 Її рекомендується використовувати для заповнення невеликих отворів усередині розпізнаних об'єктів та відновлення цілісності їхніх областей.
 
-[//]: # (IMAGE: Erosion and Dilation — порівняння початкового зображення, результату ерозії та результату дилатації)
-
-![Приклад Erosion and Dilation](images/color-thresholding/erosion-and-dilation.png)
-
 ## Інверсія відтінку (Hue Inversion)
 
 Hue Inversion використовується для розпізнавання червоних цілей.
@@ -139,8 +132,13 @@ Hue Inversion використовується для розпізнавання
 
 Увімкнення Hue Inversion дає змогу правильно обробляти цей особливий випадок і розпізнавати червоні об'єкти, значення відтінку яких знаходяться по обидва боки діапазону Hue.
 
-[//]: # (IMAGE: Hue Inversion — скриншот налаштування інверсії відтінку та приклад розпізнавання червоного об'єкта)
-
-![Приклад Hue Inversion](images/color-thresholding/hue-inversion.png)
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%;">
+  <iframe 
+    src="https://player.vimeo.com/video/872692954?autoplay=1&loop=1&muted=1&background=1" 
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
+    allow="autoplay; fullscreen; picture-in-picture" 
+    allowfullscreen>
+  </iframe>
+</div>
 
 
