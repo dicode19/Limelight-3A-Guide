@@ -16,9 +16,14 @@
 
 У сезоні 2019 року було додано режим **Closest** (найближчий). Він дає змогу вибирати ціль, яка розташована найближче до налаштованого перехрестя прицілу (Crosshair).
 
-[//]: # (IMAGE: Sort Modes — скриншот налаштувань режимів сортування)
-
-![Режими сортування контурів](images/contour-filtering/sort-modes.png)
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%;">
+  <iframe 
+    src="https://player.vimeo.com/video/872713415?autoplay=1&loop=1&muted=1&background=1" 
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
+    allow="autoplay; fullscreen; picture-in-picture" 
+    allowfullscreen>
+  </iframe>
+</div>
 
 ## Площа цілі (Target Area)
 
@@ -32,9 +37,14 @@
 
 Площа квадрата залежить від квадрата довжини його сторони, а використання залежності четвертого степеня забезпечує ще більшу точність у нижній частині діапазону.
 
-[//]: # (IMAGE: Target Area — скриншот повзунка та його налаштувань)
-
-![Налаштування площі цілі](images/contour-filtering/target-area.png)
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%;">
+  <iframe 
+    src="https://player.vimeo.com/video/872713389?autoplay=1&loop=1&muted=1&background=1" 
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
+    allow="autoplay; fullscreen; picture-in-picture" 
+    allowfullscreen>
+  </iframe>
+</div>
 
 ## Заповненість цілі (Target Fullness)
 
@@ -46,9 +56,14 @@
 - Суцільна прямокутна ціль матиме значення заповненості, близьке до 1,0.
 - Ціль U-подібної форми матиме значно менше значення, оскільки значна частина її обмежувального прямокутника не містить активних пікселів.
 
-[//]: # (IMAGE: Target Fullness — порівняння суцільної та U-подібної цілі)
-
-![Приклад заповненості контурів](images/contour-filtering/target-fullness.png)
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%;">
+  <iframe 
+    src="https://player.vimeo.com/video/872713369?autoplay=1&loop=1&muted=1&background=1" 
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
+    allow="autoplay; fullscreen; picture-in-picture" 
+    allowfullscreen>
+  </iframe>
+</div>
 
 ## Співвідношення сторін цілі (Target Aspect Ratio)
 
@@ -62,9 +77,14 @@ Aspect\ Ratio = \frac{Width}{Height}
 
 **Особливість налаштування:** повзунок співвідношення сторін також використовує квадратичну шкалу, що забезпечує нелінійний розподіл значень.
 
-[//]: # (IMAGE: Target Aspect Ratio — приклади вертикального та горизонтального прямокутників)
-
-![Приклади співвідношення сторін](images/contour-filtering/target-aspect-ratio.png)
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%;">
+  <iframe 
+    src="https://player.vimeo.com/video/872713346?autoplay=1&loop=1&muted=1&background=1" 
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
+    allow="autoplay; fullscreen; picture-in-picture" 
+    allowfullscreen>
+  </iframe>
+</div>
 
 ## Фільтр напрямку (Direction Filter)
 
@@ -72,9 +92,14 @@ Aspect\ Ratio = \frac{Width}{Height}
 
 Він дає змогу залишати лише ті контури, напрямок яких відповідає заданим умовам, відкидаючи об'єкти з невідповідною орієнтацією.
 
-[//]: # (IMAGE: Direction Filter — скриншот налаштування фільтра напрямку)
-
-![Налаштування фільтра напрямку](images/contour-filtering/direction-filter.png)
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%;">
+  <iframe 
+    src="https://player.vimeo.com/video/872713315?autoplay=1&loop=1&muted=1&background=1" 
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
+    allow="autoplay; fullscreen; picture-in-picture" 
+    allowfullscreen>
+  </iframe>
+</div>
 
 ## Інтелектуальне відхилення дрібних об'єктів (Smart Speckle Rejection)
 
@@ -86,9 +111,14 @@ Aspect\ Ratio = \frac{Width}{Height}
 
 Функцію було додано в сезоні 2019 року. Одним із її основних призначень стало усунення відбиттів світлодіодів Limelight, які могли сприйматися камерою як окремі цілі, коли робот перебував дуже близько до об'єкта.
 
-[//]: # (IMAGE: Smart Speckle Rejection — приклад відхилення світлових відбиттів)
-
-![Приклад роботи Smart Speckle Rejection](images/contour-filtering/smart-speckle-rejection.png)
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%;">
+  <iframe 
+    src="https://player.vimeo.com/video/872713289?autoplay=1&loop=1&muted=1&background=1" 
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
+    allow="autoplay; fullscreen; picture-in-picture" 
+    allowfullscreen>
+  </iframe>
+</div>
 
 ## Групування цілей (Target Grouping)
 
@@ -103,9 +133,14 @@ Aspect\ Ratio = \frac{Width}{Height}
 
 Цю можливість було додано в сезоні 2022 року для поліпшення відстеження верхньої цілі Hub.
 
-[//]: # (IMAGE: Target Grouping — приклади Dual Mode та Tri Mode)
-
-![Режими групування цілей](images/contour-filtering/target-grouping.png)
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%;">
+  <iframe 
+    src="https://player.vimeo.com/video/872713266?autoplay=1&loop=1&muted=1&background=1" 
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
+    allow="autoplay; fullscreen; picture-in-picture" 
+    allowfullscreen>
+  </iframe>
+</div>
 
 ### Фільтр перетину (Intersection Filter — лише для подвійних цілей)
 
@@ -113,9 +148,14 @@ Aspect\ Ratio = \frac{Width}{Height}
 
 Він використовується для перевірки взаємного розташування двох контурів і відсіювання груп, геометрія яких не відповідає очікуваній конфігурації цілі.
 
-[//]: # (IMAGE: Intersection Filter — приклад перевірки перетину двох цілей)
-
-![Приклад роботи Intersection Filter](images/contour-filtering/intersection-filter.png)
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%;">
+  <iframe 
+    src="https://player.vimeo.com/video/872713251?autoplay=1&loop=1&muted=1&background=1" 
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
+    allow="autoplay; fullscreen; picture-in-picture" 
+    allowfullscreen>
+  </iframe>
+</div>
 
 ### Розумне групування цілей (Smart Target Grouping)
 
@@ -125,9 +165,14 @@ Aspect\ Ratio = \frac{Width}{Height}
 
 Це корисно в ситуаціях, коли кількість видимих елементів цілі може змінюватися.
 
-[//]: # (IMAGE: Smart Target Grouping — скриншот налаштувань та результату групування)
-
-![Приклад Smart Target Grouping](images/contour-filtering/smart-target-grouping.png)
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%;">
+  <iframe 
+    src="https://player.vimeo.com/video/872718362?autoplay=1&loop=1&muted=1&background=1" 
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
+    allow="autoplay; fullscreen; picture-in-picture" 
+    allowfullscreen>
+  </iframe>
+</div>
 
 ### Відхилення сторонніх об'єктів (Outlier Rejection)
 
@@ -139,9 +184,14 @@ Aspect\ Ratio = \frac{Width}{Height}
 
 Якщо основні фільтри налаштовані неправильно, механізм виявлення сторонніх об'єктів може погіршити результат замість того, щоб його покращити.
 
-[//]: # (IMAGE: Outlier Rejection — приклад відхилення окремого контуру від групи)
-
-![Приклад Outlier Rejection](images/contour-filtering/outlier-rejection.png)
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%;">
+  <iframe 
+    src="https://player.vimeo.com/video/872718393?autoplay=1&loop=1&muted=1&background=1" 
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
+    allow="autoplay; fullscreen; picture-in-picture" 
+    allowfullscreen>
+  </iframe>
+</div>
 
 # Вихідні дані (Output)
 
@@ -159,9 +209,14 @@ Aspect\ Ratio = \frac{Width}{Height}
 
 Це дає змогу адаптувати точку наведення до геометрії конкретного об'єкта.
 
-[//]: # (IMAGE: Targeting Region — приклади різних точок наведення)
-
-![Налаштування області наведення](images/contour-filtering/targeting-region.png)
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%;">
+  <iframe 
+    src="https://player.vimeo.com/video/872713229?autoplay=1&loop=1&muted=1&background=1" 
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
+    allow="autoplay; fullscreen; picture-in-picture" 
+    allowfullscreen>
+  </iframe>
+</div>
 
 ## Передавати необроблені координати кутів? (Send Raw Corners?)
 
@@ -169,19 +224,12 @@ Aspect\ Ratio = \frac{Width}{Height}
 
 Кількість кутових точок, які передаються, можна налаштувати за допомогою параметра **Contour Simplification** на вкладці Contour Filtering.
 
-[//]: # (IMAGE: Send Raw Corners — скриншот налаштування параметра)
-
-![Налаштування Send Raw Corners](images/contour-filtering/send-raw-corners.png)
-
 ## Передавати JSON через NetworkTables? (Send JSON over NT?)
 
 Якщо встановити значення **Yes**, Limelight передаватиме результати обробки у форматі JSON через NetworkTables.
 
 Це дає змогу отримувати структуровані дані про виявлені цілі та використовувати їх у програмному забезпеченні робота.
 
-[//]: # (IMAGE: Send JSON over NT — скриншот налаштування)
-
-![Налаштування Send JSON over NT](images/contour-filtering/send-json-over-nt.png)
 
 ## Калібрування перехрестя прицілу (Crosshair Calibration)
 
@@ -199,12 +247,14 @@ Aspect\ Ratio = \frac{Width}{Height}
 
 Докладнішу інформацію дивіться в розділі документації, присвяченому калібруванню.
 
-[//]: # (IMAGE: Crosshair Calibration — приклад калібрування прицілу)
-
-![Приклад Crosshair Calibration](images/contour-filtering/crosshair-calibration.png)
-
-[//]: # (VIDEO: Crosshair Calibration — демонстрація процесу калібрування)
-[//]: # (VIDEO LINK: додати посилання на відео)
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%;">
+  <iframe 
+    src="https://player.vimeo.com/video/872713184?autoplay=1&loop=1&muted=1&background=1" 
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
+    allow="autoplay; fullscreen; picture-in-picture" 
+    allowfullscreen>
+  </iframe>
+</div>
 
 # 3D-обробка (3D)
 
@@ -218,19 +268,11 @@ Aspect\ Ratio = \frac{Width}{Height}
 
 Для роботи цієї функції необхідно ввімкнути режим зображення високої роздільної здатності **960 × 720**.
 
-[//]: # (IMAGE: Compute 3D — скриншот налаштування та результату)
-
-![Налаштування Compute 3D](images/contour-filtering/compute-3d.png)
-
 ## Примусово використовувати опуклу оболонку (Force Convex)
 
 Цей параметр дає змогу використовувати лише крайні зовнішні кутові точки цілі під час виконання алгоритму SolvePnP.
 
 Це допомагає уникнути використання внутрішніх або зайвих точок контуру під час розрахунку просторового положення об'єкта.
-
-[//]: # (IMAGE: Force Convex — приклад вибору зовнішніх кутових точок)
-
-![Приклад Force Convex](images/contour-filtering/force-convex.png)
 
 ## Спрощення контуру (Contour Simplification)
 
@@ -240,19 +282,11 @@ Aspect\ Ratio = \frac{Width}{Height}
 
 Це також впливає на кількість кутових точок, які можуть передаватися разом із результатами обробки.
 
-[//]: # (IMAGE: Contour Simplification — порівняння початкового та спрощеного контуру)
-
-![Приклад Contour Simplification](images/contour-filtering/contour-simplification.png)
-
 ## Допустима похибка (Acceptable Error)
 
 Limelight повертатиме ціль лише тоді, коли вона успішно проходить перевірку репроєкції (Reprojection Test) із допустимою похибкою, що вимірюється в пікселях.
 
 Цей параметр визначає максимально допустиму похибку під час перевірки відповідності розрахованого положення об'єкта його зображенню.
-
-[//]: # (IMAGE: Acceptable Error — скриншот налаштування допустимої похибки)
-
-![Налаштування Acceptable Error](images/contour-filtering/acceptable-error.png)
 
 ## Зміщення цілі по осі Z (Goal Z-Offset)
 
@@ -260,7 +294,6 @@ Limelight повертатиме ціль лише тоді, коли вона �
 
 Він дає змогу коригувати значення глибини (3D Depth), яке визначає відстань до цілі.
 
-[//]: # (IMAGE: Goal Z-Offset — скриншот параметра та 3D-результату)
 
 ![Налаштування Goal Z-Offset](images/contour-filtering/goal-z-offset.png)
 
