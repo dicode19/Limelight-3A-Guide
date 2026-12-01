@@ -20,6 +20,8 @@
 
 ![Вибір режиму Threshold](https://player.vimeo.com/video/872693008)
 
+https://player.vimeo.com/video/872693008
+
 ## Інструменти колірної фільтрації (Thresholding Wands)
 
 Інструменти Thresholding Wands дають змогу натискати на окремі ділянки відеопотоку Limelight для автоматичного налаштування HSV-фільтрації.
