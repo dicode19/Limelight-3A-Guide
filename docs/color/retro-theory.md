@@ -295,7 +295,7 @@ a_x = \operatorname{atan2}(x, 1)
 $$
 
 $$
-a_y = \operatorname{atan2}(y, 1)
+a_y = \mathrm{atan2}(y, 1)
 $$
 
 Отримані кути визначають напрямок на ціль відносно оптичної осі камери.
