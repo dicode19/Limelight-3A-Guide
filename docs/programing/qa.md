@@ -18,7 +18,8 @@
 
 ### П: Як зчитувати дані з Limelight у Java-коді для OpMode?
 * **Відповідь:** У сучасних проєктах FTC (з використанням SDK REV) камера зазвичай додається через апаратну конфігурацію (*HardwareMap*). Ви можете використовувати офіційний клас `Limelight3A` для отримання результатів:
-  ```java
+
+  
   Limelight3A limelight = hardwareMap.get(Limelight3A.class, "limelight");
   LLResult result = limelight.getLatestResult();
   if (result != null && result.isValid()) {
