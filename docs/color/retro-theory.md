@@ -2,7 +2,6 @@
 
 
 
-в
 !!! warning "Увага!"
     **Ретрорефлективні цілі (Retroreflective Targets) не використовуються в офіційних змаганнях FIRST Tech Challenge (FTC).**
 
