@@ -294,7 +294,3 @@ Limelight повертатиме ціль лише тоді, коли вона �
 
 Він дає змогу коригувати значення глибини (3D Depth), яке визначає відстань до цілі.
 
-
-![Налаштування Goal Z-Offset](images/contour-filtering/goal-z-offset.png)
-
-
