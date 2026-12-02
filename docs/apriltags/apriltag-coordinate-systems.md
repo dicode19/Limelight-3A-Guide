@@ -108,7 +108,7 @@ Limelight використовує перетворення координат, 
 - **Y+** — вниз.
 - **Z+** — уперед.
 
-![Приклад Hue Inversion]([../../images/color-thresholding/hue-inversion.png](https://docs.wpilib.org/en/stable/_images/field-red-alliance.svg))
+![Приклад Hue Inversion](https://docs.wpilib.org/en/stable/_images/field-red-alliance.svg)
 
 Отже, осі FTC SDK та Limelight Camera Space не збігаються. Під час передавання або перетворення координат між цими системами потрібно враховувати різницю напрямків осей.
 
