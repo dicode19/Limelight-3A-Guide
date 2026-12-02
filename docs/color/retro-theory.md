@@ -32,13 +32,9 @@ Limelight використовує світлодіоди зеленого ко�
 3. Завдяки низькій експозиції навколишні об'єкти залишаються темними.
 4. Яскрава ціль стає помітною на зображенні та може бути виділена за допомогою колірної фільтрації.
 
-[//]: # (IMAGE 1: Vision Target Examples — приклади ретрорефлективних цілей)
-
-![Приклади ретрорефлективних цілей](images/retro-theory/vision-target-examples.png)
-
 [//]: # (IMAGE 2: Vision Target Example — приклад зображення цілі за низької експозиції та активного освітлення)
 
-![Приклад зображення ретрорефлективної цілі](images/retro-theory/vision-target-example.png)
+![Приклад зображення ретрорефлективної цілі](https://docs.limelightvision.io/assets/images/VisionTargetExample2-84f341a24816b3af0e29c888bdcdb682.jpg)
 
 **Примітка для FTC:** цей метод можна використовувати для власних систем наведення та розпізнавання, якщо конструкція цілі передбачає ретрорефлективний матеріал. Він не є обов'язковою умовою для всіх систем комп'ютерного зору FTC.
 
@@ -61,7 +57,7 @@ Limelight виконує колірну фільтрацію в колірній
 
 [//]: # (IMAGE 3: HSV Image — приклад представлення зображення в колірній моделі HSV)
 
-![Колірна модель HSV](images/retro-theory/hsv-image.png)
+![Колірна модель HSV](https://docs.limelightvision.io/assets/images/HSVImage-c5e7aeb7644f6632b2001a39efbecde6.png)
 
 **Правильне налаштування фільтрації**
 
@@ -73,7 +69,7 @@ Limelight виконує колірну фільтрацію в колірній
 
 [//]: # (IMAGE 4: Thresholding Example — порівняння неправильного та правильного результату колірної фільтрації)
 
-![Порівняння результатів Thresholding](images/retro-theory/thresholding-example.png)
+![Порівняння результатів Thresholding](https://docs.limelightvision.io/assets/images/thresholdingexample-a34f58cf1a2b2f42b7d89123fa7662c1.png)
 
 Іноді освітлення, вікна або інші яскраві об'єкти можуть залишатися на зображенні навіть після колірної фільтрації. Для усунення таких об'єктів використовується наступний етап — фільтрація контурів.
 
@@ -111,7 +107,7 @@ Aspect\ Ratio = \frac{Width}{Height}
 
 [//]: # (IMAGE 5: Target — приклад цілі з широким співвідношенням сторін)
 
-![Приклад геометрії цілі](images/retro-theory/target-aspect-example.png)
+![Приклад геометрії цілі](https://docs.limelightvision.io/assets/images/Target1-8ddeaa389f537cbf43ed2581f48fa7c1.jpg)
 
 **Важливо:** кут огляду камери може суттєво впливати на співвідношення сторін контуру.
 
@@ -146,7 +142,8 @@ Fullness = \frac{Contour\ Area}{Convex\ Hull\ Area}
 
 [//]: # (IMAGE 7: Contour Fullness — приклад цілі з низьким значенням Fullness)
 
-![Приклад заповненості контуру](images/retro-theory/contour-fullness.png)
+![Приклад заповненості контуру](https://docs.limelightvision.io/assets/images/Target3-f47fdfdec6e2a816c16820fe9414dd2c.jpg)
+
 
 Limelight має декілька параметрів фільтрації контурів. Їх можна комбінувати відповідно до геометричних характеристик цілі, яку потрібно відстежувати.
 
@@ -218,7 +215,7 @@ ny = \frac{(H-1)/2 - py}{H/2}
 
 [//]: # (IMAGE 8: Pixels to Angles — схема координат пікселів та напрямків осей)
 
-![Система координат пікселів](images/retro-theory/pixels-to-angles.png)
+![Система координат пікселів](https://docs.limelightvision.io/assets/images/Pixels2Angles_1-569ff2b90bfe78728ba499bc7005a3c2.jpg)
 
 ### Площина проєкції (View Plane)
 
@@ -249,7 +246,7 @@ vph = 2 \cdot \tan\left(\frac{vertical\_fov}{2}\right)
 
 [//]: # (IMAGE 9: Pixels to Angle Normalized Coords — схема нормалізованих координат та площини проєкції)
 
-![Нормалізовані координати та площина проєкції](images/retro-theory/normalized-coordinates.png)
+![Нормалізовані координати та площина проєкції](https://docs.limelightvision.io/assets/images/Pixels2Angles_NormalizedCoords-557fc74ed1002d8bbe18b3ff2113b109.jpg)
 
 ### Обчислення координат на площині проєкції
 
