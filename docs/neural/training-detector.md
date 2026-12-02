@@ -81,6 +81,15 @@
 
 Відкрийте інструмент і вставте посилання на архів із набором даних, який ви завантажили на Google Drive.
 
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%;">
+  <iframe 
+    src="https://player.vimeo.com/video/1157368737?autoplay=1&loop=1&muted=1&background=1" 
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
+    allow="autoplay; fullscreen; picture-in-picture" 
+    allowfullscreen>
+  </iframe>
+</div>
+
 ### Налаштування навчання
 
 Перед запуском перевірте доступ до файлу на Google Drive. Він має бути доступний для перегляду за посиланням або для відповідного облікового запису, який використовує інструмент навчання.
