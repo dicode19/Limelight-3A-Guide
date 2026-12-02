@@ -2,7 +2,16 @@
 
 **Limelight 3A** — це камера комп'ютерного зору, розроблена з урахуванням потреб команд FIRST Tech Challenge (FTC). Вона дає змогу розпізнавати ігрові об'єкти, знаходити AprilTag, визначати положення робота на полі та виконувати інші завдання без складного налаштування OpenCV.
 
-У цьому посібнику розглянуто встановлення, підключення, початкове налаштування та підготовку Limelight 3A до роботи з FTC Robot Controller.
+У цьому посібнику розглянуто встановлення, підключення, початкове налаштування та підготовку Limelight 3A до роботи з FTC Robot Controller, також можна переглянути відео:
+
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%;">
+  <iframe 
+    src="https://www.youtube.com/watch?v=JC97SSYlv38"
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
+    allow="autoplay; fullscreen; picture-in-picture" 
+    allowfullscreen>
+  </iframe>
+</div>
 
 ## 1. Технічні характеристики
 
