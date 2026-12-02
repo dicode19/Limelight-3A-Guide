@@ -94,6 +94,15 @@ Map Builder підтримує завантаження додаткових м�
 
 Результатом буде файл `.fmap`, який можна завантажити в Limelight для локалізації робота.
 
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%;">
+  <iframe 
+    src="https://player.vimeo.com/video/910690606?autoplay=1&loop=1&muted=1&background=1" 
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
+    allow="autoplay; fullscreen; picture-in-picture" 
+    allowfullscreen>
+  </iframe>
+</div>
+
 **Важливо:** перед використанням карти перевір її відповідність поточному сезону FTC. Особливу увагу приділи ID, розмірам та координатам AprilTags.
 
 ## AprilTag Generator
@@ -103,6 +112,15 @@ Map Builder підтримує завантаження додаткових м�
 Відкрити генератор можна за посиланням:
 
 [Limelight AprilTag Generator](https://tools.limelightvision.io/apriltag-generator)
+
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%;">
+  <iframe 
+    src="https://player.vimeo.com/video/910687706?autoplay=1&loop=1&muted=1&background=1" 
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
+    allow="autoplay; fullscreen; picture-in-picture" 
+    allowfullscreen>
+  </iframe>
+</div>
 
 ### Налаштування генератора
 
