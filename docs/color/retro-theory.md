@@ -294,11 +294,14 @@ $$
 a_x = \operatorname{atan2}(x, 1)
 $$
 
+
 $$
 a_y = \mathrm{atan2}(y, 1)
 $$
 
+
 Отримані кути визначають напрямок на ціль відносно оптичної осі камери.
+
 [//]: # (IMAGE 10: Pixels to Angle Calculation — схема обчислення горизонтального та вертикального кутів)
 
 ![Розрахунок кутів наведення](https://docs.limelightvision.io/assets/images/Pixels2Angles_AngleCalc-4c16a75ea1ffc11db8c9e1e909fc55ff.jpg)
