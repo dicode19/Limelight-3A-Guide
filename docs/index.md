@@ -7,6 +7,16 @@
 Тут зібрані інструкції, приклади та пояснення, адаптовані для використання Limelight 3A у FTC.
 
 [Limelight 3A](https://docs.limelightvision.io/docs/docs-limelight/getting-started/limelight-3a) — це спеціалізована смарт-камера, оптимізована для змагань з робототехніки (зокрема FTC), яка забезпечує високошвидкісну обробку зображень, трекінг AprilTag та роботу з нейромережами без зайвого налаштування.
+
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%;">
+  <iframe 
+    src="https://www.youtube.com/embed/JC97SSYlv38" 
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+    allowfullscreen>
+  </iframe>
+</div>
+
 ## Що ви знайдете в документації?
 
 - **Початок роботи** — підключення Limelight 3A, перше налаштування та знайомство з інтерфейсом.
