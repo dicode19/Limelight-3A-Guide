@@ -117,7 +117,7 @@ Aspect\ Ratio = \frac{Width}{Height}
 
 [//]: # (IMAGE 6: Target Perspective — приклад зміни видимої форми цілі залежно від кута огляду)
 
-![Вплив кута огляду на форму контуру](images/retro-theory/target-perspective.png)
+![Вплив кута огляду на форму контуру](https://docs.limelightvision.io/assets/images/Target3-f47fdfdec6e2a816c16820fe9414dd2c.jpg)
 
 ### Заповненість контуру (Contour Fullness)
 
@@ -142,8 +142,7 @@ Fullness = \frac{Contour\ Area}{Convex\ Hull\ Area}
 
 [//]: # (IMAGE 7: Contour Fullness — приклад цілі з низьким значенням Fullness)
 
-![Приклад заповненості контуру](https://docs.limelightvision.io/assets/images/Target3-f47fdfdec6e2a816c16820fe9414dd2c.jpg)
-
+![Приклад заповненості контуру](https://docs.limelightvision.io/assets/images/Target0-b19668a5f7b2e5ef711fabf127b64f51.jpg)
 
 Limelight має декілька параметрів фільтрації контурів. Їх можна комбінувати відповідно до геометричних характеристик цілі, яку потрібно відстежувати.
 
